@@ -1,0 +1,19 @@
+/* Box Container */
+.box-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Flex */
+.flex{display: flex;}
+
+.d-none{display: none;}
+
+/* Transition Hover */
+.tr {
+    transition: all 0.5s ease;
+}
+
+.tr:hover {
+    transform: translateY(-5px);
+}

@@ -1,0 +1,151 @@
+
+/* ============================== */
+/* Responsive 🤩 */
+/* ============================== */
+
+/* Tablet */
+@media screen and (max-width: 992px) {
+
+    .hero-wrapper {padding-bottom: 2rem;}
+
+    /* Header */
+    .header__menu {
+        gap: 1.5rem;
+    }
+
+    .header__menu-link {
+        font-size: 1rem;
+    }
+
+    /* Hero */
+    .hero__content {
+        margin-top: 4rem;
+    }
+
+    .hero__title {
+        font-size: 2.7rem;
+    }
+
+    .hero__job {
+        font-size: 1.7rem;
+    }
+
+    .hero__image img {
+        width: 100%;
+    }
+
+    .hero__description br {
+        display: none;
+    }
+
+}
+
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+
+    /* Hero Wrapper */
+    .hero-wrapper {
+        padding: 0 1.2rem;
+    }
+
+    /* Header */
+    .header__container {
+        padding: 1.5rem 0;
+    }
+
+    .header__nav {
+        display: none;
+    }
+
+    .box-icon {
+        display: block;
+        width: 35px;
+        height: 35px;
+        color: #FFFFFF;
+    }
+
+    /* Hero */
+    .hero {
+        margin-top: 0;
+    }
+
+    .hero__container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero__content {
+        margin-top: 2rem;
+        align-items: center;
+    }
+
+    .hero__title {
+        font-size: 2.5rem;
+    }
+
+    .hero__job {
+        font-size: 1.5rem;
+    }
+
+    .hero__description {
+        font-size: 0.95rem;
+        line-height: 1.8;
+    }
+
+    .hero__socials {
+        justify-content: center;
+    }
+
+    .hero__actions {
+        justify-content: center;
+        gap: 1.5rem;
+        flex-wrap: wrap;
+    }
+
+    .hero__image {
+        margin-top: 2rem;
+        display: flex;
+        justify-content: center;
+    }
+
+    .hero__image img {
+        width: 85%;
+    }
+
+}
+
+
+/* Small Mobile */
+@media screen and (max-width: 480px) {
+
+    /* Hero */
+    .hero__title {
+        font-size: 2rem;
+    }
+
+    .hero__job {
+        font-size: 1.2rem;
+    }
+
+    .hero__description {
+        font-size: 0.85rem;
+    }
+
+    /* Hero Actions */
+    .hero__actions {
+        gap: 1rem;
+    }
+
+    .hero__btn {
+        padding: 9px 22px;
+        font-size: 0.9rem;
+    }
+
+    /* Hero Image */
+    .hero__image img {
+        width: 100%;
+    }
+
+}

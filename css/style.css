@@ -1,0 +1,12 @@
+/* Add Font */
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../assets/fonts/Montserrat-SemiBold.ttf');
+    font-style: normal;
+    font-weight: 600;
+}
+
+/* Body */
+body {
+    font-family: 'Montserrat';
+}

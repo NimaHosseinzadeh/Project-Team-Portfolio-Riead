@@ -1,0 +1,105 @@
+/* =========== */
+/* Hero Wrapper */
+/* =========== */
+
+.hero-wrapper {
+    background: linear-gradient(rgba(31, 36, 45, 0.85), rgba(31, 36, 45, 0.85)), url("../assets/images/Background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 0 2rem;
+    width: 100%;
+}
+
+/* =========== */
+/* Header 🤩 */
+/* =========== */
+
+/* Header Container */
+.header__container {
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Menu */
+.header__menu {
+    gap: 3.37rem;
+    padding: 2.5rem 0;
+}
+
+/* Menu Link */
+.header__menu-link {
+    font-size: 1.12rem;
+    color: #FFFFFF;
+    font-family: 'Montserrat';
+    font-weight: 600;
+    transition: color 0.5s ease;
+}
+
+/* Menu Link Hover */
+.header__menu-link:hover {color: #00EEFF;}
+
+.box-icon{display: none;}
+
+/* =========== */
+/* Hero 🤩 */
+/* =========== */
+
+.hero{margin-top: 2rem;}
+
+/* Hero Container */
+.hero__container {
+    justify-content: space-between;
+}
+
+/* Hero Content */
+.hero__content {
+    margin-top: 6rem;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+/* Hero Title & Job */
+.hero__title,
+.hero__job {
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+/* Hero Title */
+.hero__title {font-size: 3.25rem;}
+
+/* Hero Job */
+.hero__job {font-size: 2rem;}
+
+/* Hero Job Span */
+.hero__job-span {color: #00EEFF;}
+
+/* Hero Description */
+.hero__description {
+    line-height: 26px;
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+/* Hero Socials */
+.hero__socials {
+    gap: 1.43rem;
+    margin-top: 1rem;
+}
+
+/* Hero Actions */
+.hero__actions {
+    gap: 2.68rem;
+    margin-top: 2rem;
+}
+
+/* Hero Button */
+.hero__btn {
+    padding: 9px 29px;
+    background-color: #00EEFF;
+    border-radius: 19px;
+    font-weight: 600;
+}
+
+.hero__image img{width: 90%;}
