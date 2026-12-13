@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.pf-portfolio {
+  background-color:#1F242D;
+  font-family: Arial, sans-serif;
+  margin: 0 auto;
+  padding: 70px 0 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  min-height: 100vh; 
+  justify-content: center; 
+  width: 100%;
+}
+
+.pf-title {
+  color: white;
+  margin: 0 0 80px; 
+  text-align: center;
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 700;
+}
+
+.pf-title span {
+  color: #08d9e8;
+}
+
+.pf-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px; 
+  width: 100%;
+  max-width: 1000px; 
+  padding: 0 20px; 
+}
+
+.pf-card {
+  position: relative;
+  display: block;
+  aspect-ratio: 1.65 / 1;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #111820;
+}
+
+.pf-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+ 
+}
+
+.pf-card--active img {
+  opacity: 0.8;
+}
+
+.pf-card--active::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: linear-gradient(180deg, #00EEFF 0%, rgba(255, 255, 255, 0) 100%);
+  z-index: 0;
+}
+
+.pf-overlay {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  color: #fff;
+}
+
+.pf-overlay h3 {
+  margin: 0;
+  font-size: clamp(18px, 2vw, 27px);
+  font-weight: 700;
+}
+
+.pf-icon {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  color: #08d9e8;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1;
+
+}
