@@ -1,0 +1,199 @@
+/* Services Section */
+.services-section {
+  width: 100%;
+  min-height: 610px;
+  background-color: #303744;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 70px 20px;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: 930px;
+  margin: 0 auto;
+}
+
+/* Section Title */
+.section-title {
+  text-align: center;
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 60px;
+}
+
+.section-title span {
+  color: #08ddeb;
+}
+
+/* Services Grid */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  align-items: center;
+}
+
+/* Service Card */
+.service-card {
+  background-color: #222833;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  min-height: 276px;
+  padding: 25px 14px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.service-card p{
+    font-weight: 500;
+}
+
+/* Highlighted Card */
+.service-card.featured {
+  border-color: #08ddeb;
+  min-height: 286px;
+}
+
+/* Hover Effect */
+.service-card:hover {
+  transform: translateY(-8px);
+  border-color: #08ddeb;
+}
+
+/* Icons */
+.service-icon {
+  width: 50px;
+  height: 50px;
+  color: #08ddeb;
+  margin-bottom: 22px;
+}
+
+.service-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Card Title */
+.service-card h3 {
+  color: #08ddeb;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  margin-bottom: 20px;
+}
+
+/* Card Description */
+.service-card p {
+  color: #eeeeee;
+  font-size: 11px;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+/* Hire Button */
+.hire-btn {
+  width: 90%;
+  background-color: #ffffff;
+  color: #222833;
+  text-decoration: none;
+  text-align: center;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 30px;
+  margin-top: auto;
+  transition: all 0.3s ease;
+}
+
+.featured .hire-btn {
+  background-color: #08ddeb;
+  color: #ffffff;
+}
+
+.hire-btn:hover {
+  background-color: #08ddeb;
+  color: #ffffff;
+}
+
+/* Tablet Responsive */
+
+@media screen and (max-width: 768px) {
+  .services-section {
+    padding: 60px 25px;
+  }
+
+  .container {
+    max-width: 600px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .section-title {
+    margin-bottom: 40px;
+  }
+
+  .service-card.featured {
+    min-height: 276px;
+  }
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+  .services-section {
+    padding: 50px 20px;
+  }
+
+  .container {
+    max-width: 350px;
+  }
+
+  .section-title {
+    font-size: 21px;
+    margin-bottom: 35px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .service-card,
+  .service-card.featured {
+    min-height: 280px;
+    padding: 30px 22px 22px;
+  }
+
+  .service-icon {
+    width: 55px;
+    height: 55px;
+    margin-bottom: 20px;
+  }
+
+  .service-card h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+
+  .service-card p {
+    font-size: 13px;
+    line-height: 1.7;
+    max-width: 280px;
+  }
+
+  .hire-btn {
+    font-size: 12px;
+    padding: 9px 15px;
+  }
+}
